@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Champagne Limousines';
+  src: url('https://res.cloudinary.com/dnrtb2xev/raw/upload/v1779869698/ChampagneLimousines_jkuwpl.woff2') format('woff2'),
+       url('https://res.cloudinary.com/dnrtb2xev/raw/upload/v1779869697/ChampagneLimousines_s3skym.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
